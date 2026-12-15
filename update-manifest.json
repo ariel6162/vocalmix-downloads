@@ -1,0 +1,11 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "releaseTitle": "VocalMix v1.0.1",
+  "releaseNotes": "תוקנה פריסת הכותרת והכפתורים באולפן המיקס, ושופרה הפרדת השירה במכשיר.",
+  "apkUrl": "https://github.com/ariel6162/vocalmix-downloads/releases/download/v1.0.1/1-VocalMix-1.0.1.apk",
+  "apkFileName": "1-VocalMix-1.0.1.apk",
+  "sha256": "534185cd8681b2b0ba601d626f10e5fd000023f3c5ff9a8a433069785136c2f9",
+  "minAndroidSdk": 26,
+  "publishedAt": "2026-12-15T19:22:39Z"
+}
